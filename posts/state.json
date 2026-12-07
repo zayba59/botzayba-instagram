@@ -1,5 +1,5 @@
 {
-  "next_index": 10,
+  "next_index": 11,
   "history": [
     {
       "date": "2026-10-24",
@@ -246,6 +246,11 @@
       "title": "Test etmeden başkalaşma",
       "source": "gemini",
       "media_id": "18140031292738073"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Her emir kayıtlı. Her işlem görünür.",
+      "source": "gemini"
     }
   ]
 }
