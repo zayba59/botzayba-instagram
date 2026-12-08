@@ -1,5 +1,5 @@
 {
-  "next_index": 11,
+  "next_index": 12,
   "history": [
     {
       "date": "2026-10-24",
@@ -252,6 +252,11 @@
       "title": "Her emir kayıtlı. Her işlem görünür.",
       "source": "gemini",
       "media_id": "18136389367686169"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Grid trading'de 4 klasik hata",
+      "source": "gemini"
     }
   ]
 }
