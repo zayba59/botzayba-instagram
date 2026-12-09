@@ -1,0 +1,9 @@
+{
+  "layout": "statement",
+  "kicker": "TERİM SÖZLÜĞÜ",
+  "title": "Grid seviyesi",
+  "body": "Fiyat aralığı içinde, alım veya satış emrinin bekletildiği her bir basamak.",
+  "caption": "Terim sözlüğü serisi #1: Grid seviyesi\n\nBelirlediğin alt ve üst fiyat arasındaki aralık eşit parçalara bölünür. Bu parçaların her bir sınırı bir grid seviyesidir. Bot, fiyat bu seviyelere geldiğinde işlem yapar.",
+  "full_caption": "Terim sözlüğü serisi #1: Grid seviyesi\n\nBelirlediğin alt ve üst fiyat arasındaki aralık eşit parçalara bölünür. Bu parçaların her bir sınırı bir grid seviyesidir. Bot, fiyat bu seviyelere geldiğinde işlem yapar.\n\n⚠️ Yatırım tavsiyesi değildir. Kripto piyasaları yüksek risk içerir.\n\n#BotZayba #gridtrading #kripto #algotrading #tradingbot #binance #bitcoin #kriptopara #otomasyon #borsa",
+  "source": "gemini"
+}

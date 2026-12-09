@@ -1,5 +1,5 @@
 {
-  "next_index": 12,
+  "next_index": 13,
   "history": [
     {
       "date": "2026-10-24",
@@ -258,6 +258,11 @@
       "title": "Grid trading'de 4 klasik hata",
       "source": "gemini",
       "media_id": "18602577142068506"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Grid seviyesi",
+      "source": "gemini"
     }
   ]
 }
