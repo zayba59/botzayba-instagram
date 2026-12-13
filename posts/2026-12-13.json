@@ -1,0 +1,14 @@
+{
+  "layout": "tips",
+  "kicker": "STRATEJİ YÖNETİMİ",
+  "title": "Grid botu\nne zaman durdurulmalı?",
+  "items": [
+    "Fiyat grid aralığının dışına taştığında",
+    "Piyasada sert bir trend başladığında",
+    "Kritik bir temel haber akışı olduğunda",
+    "Kişisel risk toleransın aşıldığında"
+  ],
+  "caption": "Grid botları harika otomasyon araçlarıdır ancak \"kur ve tamamen unut\" mantığıyla çalışmazlar. Piyasa koşulları değiştiğinde stratejini gözden geçirmen gerekir.\n\nPeki botu ne zaman durdurmayı veya yeniden ayarlamayı düşünmelisin?\n\n1) Fiyat belirlediğin aralığın dışına çıkıp orada kalıcı olduğunda\n2) Yatay seyir bitip tek yönlü sert bir trend başladığında\n3) İşlem yaptığın coin hakkında beklenmedik kritik haberler geldiğinde\n4) Önceden belirlediğin zarar kes (stop) sınırına yaklaşıldığında\n\nOtomasyon kuralları uygular; fakat kuralları ne zaman güncelleyeceğinin kararı her zaman sendedir.",
+  "full_caption": "Grid botları harika otomasyon araçlarıdır ancak \"kur ve tamamen unut\" mantığıyla çalışmazlar. Piyasa koşulları değiştiğinde stratejini gözden geçirmen gerekir.\n\nPeki botu ne zaman durdurmayı veya yeniden ayarlamayı düşünmelisin?\n\n1) Fiyat belirlediğin aralığın dışına çıkıp orada kalıcı olduğunda\n2) Yatay seyir bitip tek yönlü sert bir trend başladığında\n3) İşlem yaptığın coin hakkında beklenmedik kritik haberler geldiğinde\n4) Önceden belirlediğin zarar kes (stop) sınırına yaklaşıldığında\n\nOtomasyon kuralları uygular; fakat kuralları ne zaman güncelleyeceğinin kararı her zaman sendedir.\n\n⚠️ Yatırım tavsiyesi değildir. Kripto piyasaları yüksek risk içerir.\n\n#BotZayba #gridtrading #kripto #algotrading #tradingbot #binance #bitcoin #kriptopara #otomasyon #borsa",
+  "source": "gemini"
+}
