@@ -1,5 +1,5 @@
 {
-  "next_index": 13,
+  "next_index": 14,
   "history": [
     {
       "date": "2026-10-24",
@@ -270,6 +270,11 @@
       "title": "Grid botu ne zaman durdurulmalı?",
       "source": "gemini",
       "media_id": "18153871990485178"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Spread",
+      "source": "bank"
     }
   ]
 }
