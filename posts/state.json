@@ -1,5 +1,5 @@
 {
-  "next_index": 14,
+  "next_index": 15,
   "history": [
     {
       "date": "2026-10-24",
@@ -282,6 +282,11 @@
       "title": "Bot kullanırken nelere dikkat etmeli?",
       "source": "gemini",
       "media_id": "18083959733751728"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Limit emir",
+      "source": "gemini"
     }
   ]
 }
