@@ -1,5 +1,5 @@
 {
-  "next_index": 15,
+  "next_index": 16,
   "history": [
     {
       "date": "2026-10-24",
@@ -288,6 +288,11 @@
       "title": "Limit emir",
       "source": "gemini",
       "media_id": "17944487826408407"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Arka planda neler oluyor?",
+      "source": "gemini"
     }
   ]
 }
