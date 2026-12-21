@@ -1,5 +1,5 @@
 {
-  "next_index": 16,
+  "next_index": 17,
   "history": [
     {
       "date": "2026-10-24",
@@ -306,6 +306,11 @@
       "title": "Manuel takibin yükü ağır.",
       "source": "gemini",
       "media_id": "17924802453464930"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Küçük adımlar, tutarlı döngüler.",
+      "source": "bank"
     }
   ]
 }
