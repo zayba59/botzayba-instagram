@@ -1,5 +1,5 @@
 {
-  "next_index": 18,
+  "next_index": 19,
   "history": [
     {
       "date": "2026-10-24",
@@ -318,6 +318,11 @@
       "title": "Kendine şu soruları sor",
       "source": "bank",
       "media_id": "18131401240925246"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Farkı ne?",
+      "source": "bank"
     }
   ]
 }
