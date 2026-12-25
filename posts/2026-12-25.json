@@ -1,0 +1,14 @@
+{
+  "layout": "tips",
+  "kicker": "STRATEJİ",
+  "title": "Grid botu çalışırken\nneler değişir?",
+  "items": [
+    "Her satışta elindeki varlık dengelenir",
+    "Fiyat düştükçe parça parça alım yapılır",
+    "Fiyat yükseldikçe kademeli satış yapılır",
+    "Piyasa hareket ettikçe döngü yenilenir"
+  ],
+  "caption": "Grid botu çalışmaya başladığında arkada sürekli küçük bir denge oyunu döner. Fiyat aşağı indikçe kademeli alım yapar, yukarı çıktıkça ise eldekileri parçalar halinde satarak döngüyü sürdürür.\n\nBu süreçte bot, piyasanın anlık yönünden ziyade dalgalanma boyutuyla ilgilenir. Yani tek bir büyük tahmin yapmak yerine, küçük hareketleri yakalamaya odaklanır.\n\nStratejinin nasıl işlediğini anlamak, beklentilerini doğru yönetmeni sağlar. Takipte kal, detayları paylaşmaya devam ediyoruz.",
+  "full_caption": "Grid botu çalışmaya başladığında arkada sürekli küçük bir denge oyunu döner. Fiyat aşağı indikçe kademeli alım yapar, yukarı çıktıkça ise eldekileri parçalar halinde satarak döngüyü sürdürür.\n\nBu süreçte bot, piyasanın anlık yönünden ziyade dalgalanma boyutuyla ilgilenir. Yani tek bir büyük tahmin yapmak yerine, küçük hareketleri yakalamaya odaklanır.\n\nStratejinin nasıl işlediğini anlamak, beklentilerini doğru yönetmeni sağlar. Takipte kal, detayları paylaşmaya devam ediyoruz.\n\n⚠️ Yatırım tavsiyesi değildir. Kripto piyasaları yüksek risk içerir.\n\n#BotZayba #gridtrading #kripto #algotrading #tradingbot #binance #bitcoin #kriptopara #otomasyon #borsa",
+  "source": "gemini"
+}
