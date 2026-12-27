@@ -1,5 +1,5 @@
 {
-  "next_index": 19,
+  "next_index": 20,
   "history": [
     {
       "date": "2026-10-24",
@@ -342,6 +342,11 @@
       "title": "Düşüş senaryosuna hazır mısın?",
       "source": "gemini",
       "media_id": "18113904641347111"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "BotZayba geliştirilmeye devam ediyor.",
+      "source": "bank"
     }
   ]
 }
