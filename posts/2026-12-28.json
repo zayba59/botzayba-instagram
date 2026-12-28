@@ -1,0 +1,14 @@
+{
+  "layout": "tips",
+  "kicker": "İŞLEM ÜCRETLERİ",
+  "title": "Görünmeyen maliyet",
+  "items": [
+    "Her al-sat iki kez ücret demek",
+    "Basamak aralığı ücretlerden büyük olmalı",
+    "Çok sık işlem ≠ daha iyi sonuç",
+    "Ücret indirimlerini araştır"
+  ],
+  "caption": "Grid botları çok sayıda işlem yapar. Her işlemin bir ücreti vardır.\n\nBasamaklar arası yüzde fark, toplam işlem ücretinden küçükse bot her döngüde zarar eder. Ayarları yaparken bunu mutlaka hesapla.",
+  "full_caption": "Grid botları çok sayıda işlem yapar. Her işlemin bir ücreti vardır.\n\nBasamaklar arası yüzde fark, toplam işlem ücretinden küçükse bot her döngüde zarar eder. Ayarları yaparken bunu mutlaka hesapla.\n\n⚠️ Yatırım tavsiyesi değildir. Kripto piyasaları yüksek risk içerir.\n\n#BotZayba #gridtrading #kripto #algotrading #tradingbot #binance #bitcoin #kriptopara #otomasyon #borsa",
+  "source": "bank"
+}

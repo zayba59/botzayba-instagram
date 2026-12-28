@@ -1,5 +1,5 @@
 {
-  "next_index": 20,
+  "next_index": 21,
   "history": [
     {
       "date": "2026-10-24",
@@ -348,6 +348,11 @@
       "title": "BotZayba geliştirilmeye devam ediyor.",
       "source": "bank",
       "media_id": "18124933666961394"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Görünmeyen maliyet",
+      "source": "bank"
     }
   ]
 }
