@@ -1,5 +1,5 @@
 {
-  "next_index": 22,
+  "next_index": 23,
   "history": [
     {
       "date": "2026-10-24",
@@ -372,6 +372,11 @@
       "title": "Strateji kağıt üstünde güzel. Peki ya pratikte?",
       "source": "gemini",
       "media_id": "18197650252409182"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Kontrol her zaman sende.",
+      "source": "gemini"
     }
   ]
 }
